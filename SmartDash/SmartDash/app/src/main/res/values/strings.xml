@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SmartDash</string>
+    <string name="lock_screen_service_title">SmartDash Active</string>
+    <string name="lock_screen_service_text">Smart lock screen is ready</string>
+</resources>
